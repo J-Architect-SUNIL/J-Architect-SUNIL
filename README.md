@@ -3,239 +3,171 @@
 
 <!-- HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:047857,100:34D399&height=230&section=header&text=Sunil%20Kumar%20Swain&fontSize=45&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Developer%20%C2%B7%20Backend%20Engineering&descSize=17&descAlignY=53&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:047857,100:34D399&height=230&section=header&text=Sunil%20Kumar%20Swain&fontSize=45&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Developer%20%7C%20Backend%20Engineering&descSize=17&descAlignY=55&animation=fadeIn"/>
 
 <!-- ANIMATED INTRODUCTION -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1500&color=10B981&center=true&vCenter=true&width=650&lines=You+speak+requirements.+I+deliver+APIs.;Java+%2F+Spring+Boot+%2F+REST+APIs;Beyond+Code.+Building+Systems."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3500&pause=1500&color=059669&center=true&vCenter=true&width=650&lines=You+speak+requirements.+I+deliver+APIs.;Java+%2F+Spring+Boot+%2F+Backend+Engineering;Beyond+Code.+Building+Systems."/>
 
 <br/>
 
-<a href="https://github.com/J-Architect-SUNIL">
-<img src="https://img.shields.io/badge/GITHUB-064E3B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
 <a href="mailto:sunilkumarswain679@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT-047857?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Let's_Connect-047857?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=J-Architect-SUNIL&style=for-the-badge&color=059669&label=PROFILE+VIEWS"/>
 
 </div>
 
-<br/>
+<!-- ABOUT ME -->
 
-<!-- ABOUT -->
+## ☕ A little about me
 
-## 01 — About Me
+<img align="right" width="100" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"/>
 
-<table width="100%">
-<tr>
-<td width="75%" valign="middle">
+Currently working as a **MERN Stack Developer at Zenbeta Technologies**, with a strong interest in Java and backend engineering.
 
-### Building software. Engineering solutions.
+I enjoy building APIs, solving technical problems and understanding how systems work behind the scenes.
 
-**Software Developer @ Zenbeta Technologies**
+`Clean Code` · `Backend Engineering` · `System Design`
 
-Focused on Java, Spring Boot, backend engineering and scalable application architecture.
-
-`Clean Code` · `REST APIs` · `System Design`
-
-</td>
-<td width="25%" align="center">
-
-<img width="120" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"/>
-
-</td>
-</tr>
-</table>
-
-<br/>
+<br clear="both"/>
 
 <!-- TECHNOLOGY STACK -->
 
-## 02 — Technology Stack
+## ⚡ Technologies I work with
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="50%">
+**Backend & Database**
 
-**Backend Engineering**
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,mysql,firebase&theme=dark"/>
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven&theme=dark"/>
-
-</td>
-<td align="center" width="50%">
-
-**Frontend Development**
-
-<br/>
+**Frontend**
 
 <img src="https://skillicons.dev/icons?i=react,js,html,css,vite&theme=dark"/>
 
-</td>
-</tr>
-<tr>
-<td align="center">
-
-**Database & Storage**
-
 <br/>
-
-<img src="https://skillicons.dev/icons?i=mysql,firebase&theme=dark"/>
-
-</td>
-<td align="center">
 
 **Development Tools**
 
-<br/>
-
 <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode&theme=dark"/>
-
-</td>
-</tr>
-</table>
 
 </div>
 
-<br/>
+<!-- FEATURED PROJECTS -->
 
-<!-- PROJECT SHOWCASE -->
+## 🚀 Things I've built
 
-## 03 — Selected Projects
-
-<table width="100%">
+<table>
 <tr>
 <td width="50%" valign="top">
 
-### 01 / EventHub
+### 🎟️ EventHub
 
 **Event Ticket Booking System**
 
-<img src="https://img.shields.io/badge/DEPLOYED-047857?style=flat-square"/>
-<img src="https://img.shields.io/badge/51_TESTS_PASSED-059669?style=flat-square"/>
+![Status](https://img.shields.io/badge/Deployed-047857?style=flat-square)
+![Tests](https://img.shields.io/badge/51_Tests_Passed-059669?style=flat-square)
 
-Secure event booking platform with concurrency control and role-based access.
+Secure event booking with authentication, role-based access and concurrency control.
 
 `JWT` `RBAC` `TDD` `Database Locking`
 
-<br/>
-
 <img src="https://skillicons.dev/icons?i=java,spring,react,mysql&theme=dark"/>
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/J-Architect-SUNIL/eventhub-ticket-booking-system">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-064E3B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[Explore Repository ↗](https://github.com/J-Architect-SUNIL/eventhub-ticket-booking-system)
 
 </td>
 <td width="50%" valign="top">
 
-### 02 / Ankann
+### 🛍️ Ankann
 
 **Handcrafted Products Marketplace**
 
-<img src="https://img.shields.io/badge/IN_DEVELOPMENT-CA8A04?style=flat-square"/>
+![Status](https://img.shields.io/badge/In_Development-D97706?style=flat-square)
 
-Multi-vendor marketplace exclusively for handcrafted and decorative products.
+A multi-vendor marketplace dedicated exclusively to handcrafted and decorative products.
 
 `E-Commerce` `Product Approval` `REST APIs`
 
-<br/>
-
 <img src="https://skillicons.dev/icons?i=java,spring,react&theme=dark"/>
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/J-Architect-SUNIL/ankann">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-064E3B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[Explore Repository ↗](https://github.com/J-Architect-SUNIL/ankann)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 03 / Story Feed
+### 📝 Story Feed
 
 **Social Content Platform**
 
-<img src="https://img.shields.io/badge/IN_DEVELOPMENT-CA8A04?style=flat-square"/>
+![Status](https://img.shields.io/badge/In_Development-D97706?style=flat-square)
 
-A digital platform for sharing thoughts, stories and experiences.
+A digital space for sharing thoughts, stories and experiences.
 
 `React` `Spring Boot` `REST APIs`
 
-<br/>
-
 <img src="https://skillicons.dev/icons?i=react,java,spring&theme=dark"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/WORK_IN_PROGRESS-334155?style=for-the-badge"/>
+*Work in progress*
 
 </td>
 <td width="50%" valign="top">
 
-### 04 / IoT Climate Control
+### 🌱 IoT Climate Control
 
 **Smart Farming Automation**
 
-<img src="https://img.shields.io/badge/COMPLETED-047857?style=flat-square"/>
+![Status](https://img.shields.io/badge/Completed-047857?style=flat-square)
 
-Automated temperature and humidity monitoring for mushroom farming.
+Automated temperature and humidity monitoring and control for mushroom farming.
 
-`IoT` `Automation` `Real-time Monitoring`
-
-<br/>
+`ESP8266` `IoT` `Real-time Monitoring`
 
 <img src="https://skillicons.dev/icons?i=arduino,firebase,androidstudio&theme=dark"/>
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/J-Architect-SUNIL/GMU-IoT-Mush-AC">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-064E3B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[Explore Repository ↗](https://github.com/J-Architect-SUNIL/GMU-IoT-Mush-AC)
 
 </td>
 </tr>
 </table>
 
-<br/>
+<!-- ENGINEERING INTERESTS -->
 
-<!-- ENGINEERING FOCUS -->
-
-## 04 — Engineering Focus
+## 🧠 Beyond the code
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/REST_API_Engineering-064E3B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Application_Security-047857?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Concurrency-059669?style=for-the-badge"/>
+![API](https://img.shields.io/badge/REST_API_Engineering-064E3B?style=for-the-badge)
+![Security](https://img.shields.io/badge/Application_Security-047857?style=for-the-badge)
+![Concurrency](https://img.shields.io/badge/Concurrency-059669?style=for-the-badge)
 
-<br/>
-
-<img src="https://img.shields.io/badge/Database_Design-059669?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Test_Driven_Development-047857?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Clean_Architecture-064E3B?style=for-the-badge"/>
+![Database](https://img.shields.io/badge/Database_Design-059669?style=for-the-badge)
+![Testing](https://img.shields.io/badge/Test_Driven_Development-047857?style=for-the-badge)
+![Architecture](https://img.shields.io/badge/Clean_Architecture-064E3B?style=for-the-badge)
 
 </div>
 
-<br/>
+<!-- CURRENTLY LEARNING -->
 
-<!-- CURRENTLY EXPLORING -->
-
-## 05 — Currently Exploring
+## 🔬 Currently exploring
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=spring,redis,docker&theme=dark"/>
 
-<br/><br/>
+<br/>
 
 `Spring Security Internals` · `Caching Strategies`
 
@@ -243,34 +175,18 @@ Automated temperature and humidity monitoring for mushroom farming.
 
 </div>
 
-<br/>
-
-<!-- GITHUB ANALYTICS -->
-
-## 06 — Development Activity
-
-<div align="center">
-
-<img width="85%" src="https://streak-stats.demolab.com?user=J-Architect-SUNIL&background=052E16&border=047857&stroke=047857&ring=34D399&fire=34D399&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=34D399&sideLabels=D1FAE5&dates=A7F3D0&border_radius=10"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=J-Architect-SUNIL&bg_color=052E16&color=D1FAE5&line=34D399&point=FFFFFF&area=true&area_color=047857&hide_border=true&custom_title=Contribution%20Activity&radius=10"/>
-
-</div>
-
-<br/>
-
 <!-- FOOTER -->
+
+<br/>
 
 <div align="center">
 
 ### Beyond writing code. Building systems.
 
-<sub>Design with purpose. Develop with precision.</sub>
+<sub>Always building. Always learning.</sub>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:047857,100:34D399&height=110&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:047857,100:34D399&height=100&section=footer"/>
 
 </div>
