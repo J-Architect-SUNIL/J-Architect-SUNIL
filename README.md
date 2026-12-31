@@ -1,18 +1,25 @@
 <div align="center">
-<h1>Sunil Kumar Swain</h1>
-<p><strong>Java Full-Stack Developer · Backend Engineering</strong><br />
-<em>You speak requirements. I deliver APIs.</em></p>
-<p>🟢 Software Developer @ Zenbeta Technologies<br />
-<a href="https://j-architect-sunil.github.io/J-Architect-SUNIL/"><strong>Portfolio ↗</strong></a> ·
-<a href="https://linkedin.com/in/sunil-kumar-swain-j-dev">LinkedIn ↗</a> ·
-<a href="mailto:sunilkumarswain679@gmail.com">Email</a></p>
-</div><h2>About me</h2>
-<p>I build <strong>secure APIs and reliable backend systems</strong>, with a focus on concurrency, application security and maintainable code.</p>
+  <img src="./header.svg" width="100%" alt="Sunil Kumar Swain — Java Full-Stack Developer | Backend Engineering" />
+  <p><strong><em>You speak requirements. I deliver APIs.</em></strong></p>
+  <p>🟢 <strong>Software Developer @ Zenbeta Technologies</strong></p>
+  <p>
+    <a href="mailto:sunilkumarswain679@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-005C40?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email me" /></a>
+    <a href="https://linkedin.com/in/sunil-kumar-swain-j-dev"><img src="https://img.shields.io/badge/LINKEDIN-047857?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+    <a href="#featured-projects"><img src="https://img.shields.io/badge/SEE_MY_WORK-005C40?style=flat-square&amp;logo=github&amp;logoColor=white" alt="See my work" /></a>
+  </p>
+</div>
+
+<h2>About me</h2>
+<p>I build <strong>secure APIs and reliable backend systems</strong>, with a focus on security, concurrency and maintainable code. Currently building React interfaces and integrating REST APIs at Zenbeta Technologies.</p>
 <ul>
 <li>🎓 B.Sc. IST — Gangadhar Meher University</li>
 <li>📜 Java Full Stack Certified — Ashok IT, Hyderabad</li>
 <li>🌱 Exploring Spring Security internals, Redis and scalable architecture</li>
-</ul><h2>Skills</h2><table width="100%">
+</ul>
+
+<h2>Skills</h2>
+
+<table width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
       <b>Backend</b><br />
@@ -37,7 +44,11 @@
       <code>Render</code> &nbsp; <img width="16" height="16" src="https://skillicons.dev/icons?i=github&amp;theme=light" alt="" />&nbsp;<code>GitHub</code> &nbsp; <img width="16" height="16" src="https://skillicons.dev/icons?i=idea&amp;theme=light" alt="" />&nbsp;<code>IntelliJ</code> &nbsp; <img width="16" height="16" src="https://skillicons.dev/icons?i=vscode&amp;theme=light" alt="" />&nbsp;<code>VS Code</code> &nbsp; <img width="16" height="16" src="https://skillicons.dev/icons?i=eclipse&amp;theme=light" alt="" />&nbsp;<code>Eclipse</code>
     </td>
   </tr>
-</table><h2>Featured projects</h2><table width="100%">
+</table>
+
+<h2>Featured projects</h2>
+
+<table width="100%">
   <tr>
     <td width="65%"><b>🎟 EventHub — Event Ticket Booking</b></td>
     <td width="35%" align="right">🟢 <b>Deployed</b></td>
@@ -72,6 +83,8 @@
     <td><img width="16" height="16" src="https://skillicons.dev/icons?i=react&amp;theme=light" alt="" />&nbsp;<code>React</code> &nbsp; <img width="16" height="16" src="https://skillicons.dev/icons?i=java&amp;theme=light" alt="" />&nbsp;<code>Java</code> &nbsp; <img width="16" height="16" src="https://skillicons.dev/icons?i=spring&amp;theme=light" alt="" />&nbsp;<code>Spring Boot</code></td>
     <td align="right"><em>Work in progress</em></td>
   </tr>
-</table><div align="center">
-  <p><a href="https://j-architect-sunil.github.io/J-Architect-SUNIL/">Explore the interactive portfolio ↗</a></p>
+</table>
+
+<div align="center">
+  <img src="./footer.svg" width="100%" alt="GitHub: J-Architect-SUNIL" />
 </div>
