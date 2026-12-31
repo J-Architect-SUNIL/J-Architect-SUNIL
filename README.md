@@ -1,111 +1,110 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:059669,100:6EE7B7&height=200&section=header&text=Sunil%20Kumar%20Swain&fontSize=45&fontColor=FFFFFF&fontAlignY=36&desc=Java%20Full-Stack%20Developer%20%7C%20Backend%20Engineering&descSize=16&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:022C22,50:065F46,100:10B981&height=210&section=header&text=Sunil%20Kumar%20Swain&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Java%20Full-Stack%20Developer%20%7C%20Backend%20Engineering&descSize=17&descAlignY=57"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1500&color=059669&center=true&vCenter=true&width=650&height=40&lines=You+speak+requirements.+I+deliver+APIs.;Beyond+Code.+Building+Systems."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1500&color=059669&center=true&vCenter=true&width=650&height=45&lines=You+speak+requirements.+I+deliver+APIs.;Beyond+Code.+Building+Systems."/>
 
-[![Email](https://img.shields.io/badge/Email-047857?style=flat-square&logo=gmail&logoColor=white)](mailto:sunilkumarswain679@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/J-Architect-SUNIL)
+[![Email](https://img.shields.io/badge/Get_in_Touch-047857?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sunilkumarswain679@gmail.com)
 
 </div>
 
-## ☕ About me
-
-<img align="right" width="85" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"/>
+## 👨‍💻 About me
 
 **Software Developer @ Zenbeta Technologies**
 
-Java Full-Stack Developer passionate about backend engineering, secure APIs and building reliable applications.
+Java Full-Stack Developer focused on building secure APIs, reliable backend systems and maintainable applications.
 
-- 🎓 B.Sc. IST — Gangadhar Meher University
-- 📜 Java Full Stack Certified — Ashok IT
-- 📍 Hyderabad, India
+🎓 B.Sc. IST — Gangadhar Meher University  
+📜 Java Full Stack Certified — Ashok IT, Hyderabad
 
-<br clear="both"/>
-
-## ⚡ Tech stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | <img height="36" src="https://skillicons.dev/icons?i=java,js"/> `SQL` |
-| **Backend** | <img height="36" src="https://skillicons.dev/icons?i=spring,hibernate,maven"/> |
-| **Frontend** | <img height="36" src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap"/> |
-| **Database** | <img height="36" src="https://skillicons.dev/icons?i=mysql,firebase"/> `TiDB Cloud` |
-| **Testing** | ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-6DB33F?style=flat-square) |
-| **Deployment** | <img height="36" src="https://skillicons.dev/icons?i=docker,vercel"/> `Render` |
-| **Tools** | <img height="36" src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode,eclipse"/> |
+## ⚡ Technical ecosystem
 
 <div align="center">
 
-`Core Java` · `OOP` · `Spring Security` · `Spring Data JPA` · `JDBC` · `REST APIs` · `JWT`
+<img width="85%" src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,mysql,react,js,html,css,tailwind,bootstrap,firebase,docker,git,github,postman,vercel,idea,vscode,eclipse&perline=10&theme=dark"/>
 
 </div>
 
-## 🚀 Featured work
+<div align="center">
 
-### [🎟️ EventHub — Event Ticket Booking System](https://github.com/J-Architect-SUNIL/eventhub-ticket-booking-system)
+**Backend**
+
+`Core Java` · `OOP` · `Spring Boot` · `Spring Security` · `JPA` · `JDBC` · `JWT`
+
+**Database & Testing**
+
+`SQL` · `TiDB Cloud` · `JUnit` · `Mockito`
+
+**Deployment**
+
+`Docker` · `Render` · `Vercel`
+
+</div>
+
+## 🚀 Featured projects
+
+### 🎟️ [EventHub](https://github.com/J-Architect-SUNIL/eventhub-ticket-booking-system)
+
+**Event Ticket Booking System**
 
 ![Deployed](https://img.shields.io/badge/Deployed-047857?style=flat-square)
-![APIs](https://img.shields.io/badge/REST_APIs-11-059669?style=flat-square)
-![Tests](https://img.shields.io/badge/Passing_Tests-51-059669?style=flat-square)
-![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk)
+![REST APIs](https://img.shields.io/badge/11_REST_APIs-065F46?style=flat-square)
+![Tests](https://img.shields.io/badge/51_Passing_Tests-059669?style=flat-square)
 
-Secure full-stack ticket booking platform with JWT authentication, role-based authorization and pessimistic database locking to prevent double booking.
+A secure event booking platform engineered to prevent double booking through transactional updates and pessimistic database locking.
 
-<img height="35" src="https://skillicons.dev/icons?i=java,spring,react,mysql,docker,vercel"/>
+- JWT authentication & role-based authorization.
+- Booking, cancellation and event management.
+- Tested with JUnit & Mockito.
+- Dockerized backend deployed on Render.
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/J-Architect-SUNIL/eventhub-ticket-booking-system)
+<img height="40" src="https://skillicons.dev/icons?i=java,spring,react,mysql,docker,vercel"/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+[![Explore Project](https://img.shields.io/badge/Explore_Project-064E3B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/J-Architect-SUNIL/eventhub-ticket-booking-system)
+
+---
 
 ### 📝 Story Feed
 
+**Full-Stack Story Sharing Platform**
+
 ![Status](https://img.shields.io/badge/In_Development-D97706?style=flat-square)
 
-Full-stack story sharing platform with responsive feeds, category filters and Spring Boot APIs under development.
+Responsive story discovery platform with category filters and Spring Boot APIs for stories and comments under development.
 
-<img height="35" src="https://skillicons.dev/icons?i=react,java,spring"/>
+<img height="40" src="https://skillicons.dev/icons?i=react,java,spring"/>
 
-</td>
-<td width="50%" valign="top">
+---
 
-### 🌱 IoT Climate Control
+### 🌱 [AI-Enabled IoT Climate Control](https://github.com/J-Architect-SUNIL/GMU-IoT-Mush-AC)
+
+**Smart Mushroom Farming Automation**
 
 ![Status](https://img.shields.io/badge/Completed-047857?style=flat-square)
 
-Smart mushroom farming automation with environmental forecasting, real-time monitoring and Android integration.
+Automated temperature and humidity control with Weighted Moving Average forecasting, Firebase synchronization and Android monitoring.
 
-<img height="35" src="https://skillicons.dev/icons?i=arduino,firebase,androidstudio"/>
+<img height="40" src="https://skillicons.dev/icons?i=arduino,firebase,androidstudio"/>
 
-[Explore Repository ↗](https://github.com/J-Architect-SUNIL/GMU-IoT-Mush-AC)
-
-</td>
-</tr>
-</table>
+[![Explore Project](https://img.shields.io/badge/Explore_Project-064E3B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/J-Architect-SUNIL/GMU-IoT-Mush-AC)
 
 ## 🧠 Engineering interests
 
 <div align="center">
 
-![API](https://img.shields.io/badge/API_Engineering-064E3B?style=flat-square)
-![Security](https://img.shields.io/badge/Application_Security-047857?style=flat-square)
-![Concurrency](https://img.shields.io/badge/Concurrency-059669?style=flat-square)
-![Database](https://img.shields.io/badge/Database_Transactions-047857?style=flat-square)
-![Testing](https://img.shields.io/badge/Software_Testing-064E3B?style=flat-square)
+![API](https://img.shields.io/badge/REST_API_Engineering-064E3B?style=for-the-badge)
+![Security](https://img.shields.io/badge/Application_Security-047857?style=for-the-badge)
+![Concurrency](https://img.shields.io/badge/Concurrency-059669?style=for-the-badge)
+![Testing](https://img.shields.io/badge/Software_Testing-047857?style=for-the-badge)
+![Architecture](https://img.shields.io/badge/System_Design-064E3B?style=for-the-badge)
 
-**Currently exploring:** Spring Security Internals · Redis · System Design
+**Currently exploring:** Spring Security Internals · Redis · Scalable Architecture
 
 </div>
 
----
-
 <div align="center">
 
-**Beyond writing code. Building systems.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:059669,100:6EE7B7&height=75&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:022C22,50:065F46,100:10B981&height=65&section=footer"/>
 
 </div>
