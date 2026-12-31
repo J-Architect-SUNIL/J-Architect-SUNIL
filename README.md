@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./header.svg" width="100%" alt="Sunil Kumar Swain — Java Full-Stack Developer | Backend Engineering" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:005238,50:087F60,100:006044&amp;height=180&amp;section=header&amp;text=Sunil%20Kumar%20Swain&amp;fontSize=43&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;desc=Java%20Full-Stack%20Developer%20%7C%20Backend%20Engineering&amp;descSize=16&amp;descAlignY=58" width="100%" alt="Sunil Kumar Swain — Java Full-Stack Developer | Backend Engineering" />
   <p><strong><em>You speak requirements. I deliver APIs.</em></strong></p>
   <p>🟢 <strong>Software Developer @ Zenbeta Technologies</strong></p>
   <p>
@@ -7,19 +7,13 @@
     <a href="https://linkedin.com/in/sunil-kumar-swain-j-dev"><img src="https://img.shields.io/badge/LINKEDIN-047857?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
     <a href="#featured-projects"><img src="https://img.shields.io/badge/SEE_MY_WORK-005C40?style=flat-square&amp;logo=github&amp;logoColor=white" alt="See my work" /></a>
   </p>
-</div>
-
-<h2>About me</h2>
+</div><h2>About me</h2>
 <p>I build <strong>secure APIs and reliable backend systems</strong>, with a focus on security, concurrency and maintainable code. Currently building React interfaces and integrating REST APIs at Zenbeta Technologies.</p>
 <ul>
 <li>🎓 B.Sc. IST — Gangadhar Meher University</li>
 <li>📜 Java Full Stack Certified — Ashok IT, Hyderabad</li>
 <li>🌱 Exploring Spring Security internals, Redis and scalable architecture</li>
-</ul>
-
-<h2>Skills</h2>
-
-<table width="100%">
+</ul><h2>Skills</h2><table width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
       <b>Backend</b><br />
@@ -44,11 +38,7 @@
       <code>Render</code> &nbsp; <img width="16" height="16" src="https://skillicons.dev/icons?i=github&amp;theme=light" alt="" />&nbsp;<code>GitHub</code> &nbsp; <img width="16" height="16" src="https://skillicons.dev/icons?i=idea&amp;theme=light" alt="" />&nbsp;<code>IntelliJ</code> &nbsp; <img width="16" height="16" src="https://skillicons.dev/icons?i=vscode&amp;theme=light" alt="" />&nbsp;<code>VS Code</code> &nbsp; <img width="16" height="16" src="https://skillicons.dev/icons?i=eclipse&amp;theme=light" alt="" />&nbsp;<code>Eclipse</code>
     </td>
   </tr>
-</table>
-
-<h2>Featured projects</h2>
-
-<table width="100%">
+</table><h2>Featured projects</h2><table width="100%">
   <tr>
     <td width="65%"><b>🎟 EventHub — Event Ticket Booking</b></td>
     <td width="35%" align="right">🟢 <b>Deployed</b></td>
@@ -83,8 +73,6 @@
     <td><img width="16" height="16" src="https://skillicons.dev/icons?i=react&amp;theme=light" alt="" />&nbsp;<code>React</code> &nbsp; <img width="16" height="16" src="https://skillicons.dev/icons?i=java&amp;theme=light" alt="" />&nbsp;<code>Java</code> &nbsp; <img width="16" height="16" src="https://skillicons.dev/icons?i=spring&amp;theme=light" alt="" />&nbsp;<code>Spring Boot</code></td>
     <td align="right"><em>Work in progress</em></td>
   </tr>
-</table>
-
-<div align="center">
-  <img src="./footer.svg" width="100%" alt="GitHub: J-Architect-SUNIL" />
+</table><div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:005238,50:087F60,100:006044&amp;height=65&amp;section=footer" width="100%" alt="GitHub: J-Architect-SUNIL" />
 </div>
