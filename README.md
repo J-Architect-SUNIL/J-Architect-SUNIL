@@ -27,67 +27,57 @@
 
 <h2>Skills</h2>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <b>Backend Engineering</b><br/><br/>
-      <img height="18" src="https://skillicons.dev/icons?i=java&theme=light"/>&nbsp;Java
-      &emsp;
-      <img height="18" src="https://skillicons.dev/icons?i=spring&theme=light"/>&nbsp;Spring Boot
-      &emsp;
-      <img height="18" src="https://skillicons.dev/icons?i=hibernate&theme=light"/>&nbsp;Hibernate
-      <br/>
-      <img height="18" src="https://skillicons.dev/icons?i=maven&theme=light"/>&nbsp;Maven
-      &emsp; Security &emsp; JPA
-      <br/>
-      JDBC &emsp; JWT &emsp; REST APIs
-    </td>
-    <td width="50%" align="center" valign="top">
-      <b>Frontend Development</b><br/><br/>
-      <img height="18" src="https://skillicons.dev/icons?i=react&theme=light"/>&nbsp;React
-      &emsp;
-      <img height="18" src="https://skillicons.dev/icons?i=js&theme=light"/>&nbsp;JavaScript
-      <br/>
-      <img height="18" src="https://skillicons.dev/icons?i=html&theme=light"/>&nbsp;HTML
-      &emsp;
-      <img height="18" src="https://skillicons.dev/icons?i=css&theme=light"/>&nbsp;CSS
-      <br/>
-      <img height="18" src="https://skillicons.dev/icons?i=tailwind&theme=light"/>&nbsp;Tailwind
-      &emsp;
-      <img height="18" src="https://skillicons.dev/icons?i=bootstrap&theme=light"/>&nbsp;Bootstrap
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <b>Data &amp; Testing</b><br/><br/>
-      <img height="18" src="https://skillicons.dev/icons?i=mysql&theme=light"/>&nbsp;MySQL
-      &emsp;
-      <img height="18" src="https://skillicons.dev/icons?i=firebase&theme=light"/>&nbsp;Firebase
-      <br/>
-      TiDB Cloud &emsp; SQL
-      <br/>
-      JUnit &emsp; Mockito
-    </td>
-    <td width="50%" align="center" valign="top">
-      <b>Deployment &amp; Tools</b><br/><br/>
-      <img height="18" src="https://skillicons.dev/icons?i=docker&theme=light"/>&nbsp;Docker
-      &emsp;
-      <img height="18" src="https://skillicons.dev/icons?i=vercel&theme=light"/>&nbsp;Vercel
-      &emsp; Render
-      <br/>
-      <img height="18" src="https://skillicons.dev/icons?i=git&theme=light"/>&nbsp;Git
-      &emsp;
-      <img height="18" src="https://skillicons.dev/icons?i=github&theme=light"/>&nbsp;GitHub
-      &emsp;
-      <img height="18" src="https://skillicons.dev/icons?i=postman&theme=light"/>&nbsp;Postman
-      <br/>
-      <img height="18" src="https://skillicons.dev/icons?i=idea&theme=light"/>&nbsp;IntelliJ
-      &emsp;
-      <img height="18" src="https://skillicons.dev/icons?i=vscode&theme=light"/>&nbsp;VS Code
-      &emsp;
-      <img height="18" src="https://skillicons.dev/icons?i=eclipse&theme=light"/>&nbsp;Eclipse
-    </td>
-  </tr>
+<table>
+<tr>
+<td><b>Backend</b></td>
+<td>
+<img src="https://img.shields.io/badge/Java-005C40?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Spring_Boot-005C40?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
+<img src="https://img.shields.io/badge/Spring_Security-005C40?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"/>
+<img src="https://img.shields.io/badge/Hibernate-005C40?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate"/>
+<img src="https://img.shields.io/badge/Maven-005C40?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven"/>
+<img src="https://img.shields.io/badge/JPA-005C40?style=flat-square" alt="JPA"/>
+<img src="https://img.shields.io/badge/JDBC-005C40?style=flat-square" alt="JDBC"/>
+<img src="https://img.shields.io/badge/JWT-005C40?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+<img src="https://img.shields.io/badge/REST_APIs-005C40?style=flat-square" alt="REST APIs"/>
+</td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td>
+<img src="https://img.shields.io/badge/React-047857?style=flat-square&logo=react&logoColor=white" alt="React"/>
+<img src="https://img.shields.io/badge/JavaScript-047857?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/HTML-047857?style=flat-square&logo=html5&logoColor=white" alt="HTML"/>
+<img src="https://img.shields.io/badge/CSS-047857?style=flat-square&logo=css&logoColor=white" alt="CSS"/>
+<img src="https://img.shields.io/badge/Tailwind-047857?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind"/>
+<img src="https://img.shields.io/badge/Bootstrap-047857?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
+</td>
+</tr>
+<tr>
+<td><b>Data&nbsp;&amp;&nbsp;Testing</b></td>
+<td>
+<img src="https://img.shields.io/badge/SQL-005C40?style=flat-square" alt="SQL"/>
+<img src="https://img.shields.io/badge/MySQL-005C40?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/TiDB_Cloud-005C40?style=flat-square&logo=tidb&logoColor=white" alt="TiDB Cloud"/>
+<img src="https://img.shields.io/badge/Firebase-005C40?style=flat-square&logo=firebase&logoColor=white" alt="Firebase"/>
+<img src="https://img.shields.io/badge/JUnit-005C40?style=flat-square&logo=junit5&logoColor=white" alt="JUnit"/>
+<img src="https://img.shields.io/badge/Mockito-005C40?style=flat-square" alt="Mockito"/>
+</td>
+</tr>
+<tr>
+<td><b>Deploy&nbsp;&amp;&nbsp;Tools</b></td>
+<td>
+<img src="https://img.shields.io/badge/Docker-047857?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Render-047857?style=flat-square&logo=render&logoColor=white" alt="Render"/>
+<img src="https://img.shields.io/badge/Vercel-047857?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Git-047857?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-047857?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Postman-047857?style=flat-square&logo=postman&logoColor=white" alt="Postman"/>
+<img src="https://img.shields.io/badge/IntelliJ-047857?style=flat-square&logo=intellijidea&logoColor=white" alt="IntelliJ"/>
+<img src="https://img.shields.io/badge/VS_Code-047857?style=flat-square" alt="VS Code"/>
+<img src="https://img.shields.io/badge/Eclipse-047857?style=flat-square&logo=eclipseide&logoColor=white" alt="Eclipse"/>
+</td>
+</tr>
 </table>
 
 <h2>Featured projects</h2>
