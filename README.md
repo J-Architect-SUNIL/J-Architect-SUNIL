@@ -1,3 +1,25 @@
-<p align="center"><img src="header.svg" width="100%" align="top" alt="header"/><br><img src="role.svg" width="55.14%" align="top" alt="role"/><a href="mailto:sunilkumarswain679@gmail.com"><img src="email.svg" width="12.19%" align="top" alt="email"/></a><a href="#work"><img src="work.svg" width="32.66%" align="top" alt="work"/></a><br><img src="about.svg" width="100%" align="top" alt="about"/><br><img src="skills.svg" width="100%" align="top" alt="skills"/></p>
-<a name="work"></a>
-<p align="center"><img src="projects.svg" width="100%" align="top" alt="projects"/><br><a href="https://github.com/J-Architect-SUNIL/eventhub-ticket-booking-system"><img src="eventhub.svg" width="100%" align="top" alt="eventhub"/></a><br><a href="https://github.com/J-Architect-SUNIL/GMU-IoT-Mush-AC"><img src="iot.svg" width="100%" align="top" alt="iot"/></a><br><img src="story.svg" width="100%" align="top" alt="story"/><br><img src="footer.svg" width="100%" align="top" alt="footer"/></p>
+# Sunil Kumar Swain
+
+**Java Full-Stack Developer · Backend Engineering**
+
+> You speak requirements. I deliver APIs.
+
+Software Developer at **Zenbeta Technologies**, focused on Java, Spring Boot, REST APIs and maintainable backend systems.
+
+[**Visit my developer portfolio ↗**](https://j-architect-sunil.github.io/J-Architect-SUNIL/) · [LinkedIn](https://linkedin.com/in/sunil-kumar-swain-j-dev) · [Email](mailto:sunilkumarswain679@gmail.com)
+
+## Skills
+
+| Backend | Frontend |
+| :--- | :--- |
+| Java · Spring Boot · Security · JPA · JDBC · JWT | React · JavaScript · HTML · CSS · Tailwind · Bootstrap |
+| **Data & Testing** | **Deployment & Tools** |
+| SQL · MySQL · TiDB · JUnit · Mockito · Firebase | Docker · Render · Vercel · Git · Postman |
+
+## Featured projects
+
+- **[EventHub](https://github.com/J-Architect-SUNIL/eventhub-ticket-booking-system)** — 11 REST APIs, 51 passing backend tests, JWT and pessimistic locking. [Live demo](https://eventhub-book.vercel.app/)
+- **[IoT Climate Control](https://github.com/J-Architect-SUNIL/GMU-IoT-Mush-AC)** — Smart mushroom farming with environmental monitoring and forecasting.
+- **Story Feed** — React story discovery and Spring Boot APIs (in development).
+
+B.Sc. IST — Gangadhar Meher University · Java Full Stack — Ashok IT.
